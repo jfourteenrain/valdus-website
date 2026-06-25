@@ -11,7 +11,7 @@ export default function ContactHero() {
         <div className="absolute inset-0 opacity-40">
           <Image
             src="/images/contact/contact-hero.jpg"
-            alt="Contact Fourteen Rain"
+            alt="Contact valdus interactive"
             fill
             priority
             quality={100}
@@ -50,7 +50,7 @@ export default function ContactHero() {
               {
                 title: "LOCATION",
                 value: "Bangkok",
-                text: "Fourteen Rain Studio is based in Thailand and develops games for a global audience.",
+                text: "valdus interactive Studio is based in Thailand and develops games for a global audience.",
               },
               {
                 title: "RESPONSE",
@@ -93,7 +93,7 @@ export default function ContactHero() {
       <section className="relative hidden h-[790px] overflow-hidden bg-black text-white lg:block min-[2200px]:h-[1060px]">
         <Image
           src="/images/contact/contact-hero.jpg"
-          alt="Contact Fourteen Rain"
+          alt="Contact valdus interactive"
           fill
           priority
           quality={100}
@@ -138,7 +138,7 @@ export default function ContactHero() {
               {
                 title: "LOCATION",
                 value: "Bangkok",
-                text: "Fourteen Rain Studio is based in Thailand and develops games for a global audience.",
+                text: "valdus interactive Studio is based in Thailand and develops games for a global audience.",
               },
               {
                 title: "RESPONSE",

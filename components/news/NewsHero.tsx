@@ -30,7 +30,7 @@ const newsItems = [
     category: "NEWS",
     date: "OCT 16, 2026",
     description:
-      "Fourteen Rain Studio prepares to showcase BE LOST to players and media.",
+      "valdus interactive Studio prepares to showcase BE LOST to players and media.",
     image: "/images/news/news-3.jpg",
     href: "/news/taipei-game-show-2026",
   },
@@ -45,7 +45,7 @@ export default function NewsHero() {
       ====================================================== */}
       <Image
         src="/images/news/home-heroV4.jpg"
-        alt="Fourteen Rain News"
+        alt="valdus interactive News"
         fill
         priority
         quality={100}
@@ -82,7 +82,7 @@ export default function NewsHero() {
             <br />
             announcements, and devlogs
             <br />
-            from Fourteen Rain Studio.
+            from valdus interactive Studio.
           </p>
         </div>
 

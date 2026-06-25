@@ -161,7 +161,7 @@ export default function BeLostDetail() {
 
               <div className="grid grid-cols-[110px_1fr]">
                 <span className="text-white/85">DEVELOPER</span>
-                <span>Fourteen Rain Studio</span>
+                <span>valdus interactive Studio</span>
               </div>
 
               <div className="grid grid-cols-[110px_1fr]">
@@ -324,7 +324,7 @@ export default function BeLostDetail() {
               <div className="mt-3 grid gap-1 text-[13px] text-white/65 min-[2200px]:mt-5 min-[2200px]:gap-3 min-[2200px]:text-[15px]">
                 {[
                   ["GENRE", "Survival Horror"],
-                  ["DEVELOPER", "Fourteen Rain Studio"],
+                  ["DEVELOPER", "valdus interactive Studio"],
                   ["RELEASE", "Coming Soon"],
                   ["PLATFORM", "Windows PC"],
                 ].map(([label, value]) => (

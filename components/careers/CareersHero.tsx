@@ -7,7 +7,7 @@ export default function CareersHero() {
       {/* BACKGROUND IMAGE */}
       <Image
         src="/images/careers/careers-hero.jpg"
-        alt="Careers at Fourteen Rain"
+        alt="Careers at valdus interactive"
         fill
         priority
         quality={100}
@@ -29,11 +29,11 @@ export default function CareersHero() {
           <h1 className="text-[62px] font-light uppercase leading-none tracking-[0.18em] text-white min-[2200px]:text-[86px]">
             CAREERS
             <br />
-            FOURTEEN RAIN
+            valdus interactive
           </h1>
 
           <p className="max-w-[620px] text-[17px] leading-8 text-white/65 min-[2200px]:max-w-[760px] min-[2200px]:text-[22px] min-[2200px]:leading-10">
-            Fourteen Rain is not currently hiring for any positions.
+            valdus interactive is not currently hiring for any positions.
             However, we are always happy to connect with talented individuals,
             creative collaborators, and industry partners.
             <br />

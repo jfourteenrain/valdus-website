@@ -42,13 +42,13 @@ const newsData: Record<
     date: "OCT 16, 2026",
     image: "/images/news/news-3.jpg",
     content: [
-      "Fourteen Rain Studio is proud to announce that BE LOST will be showcased at Gamescom 2025 in Cologne, Germany, one of the world's largest and most influential gaming events. This milestone marks an important step in bringing the game to a global audience and sharing our vision of Thai-inspired survival horror with players from around the world.",
+      "valdus interactive Studio is proud to announce that BE LOST will be showcased at Gamescom 2025 in Cologne, Germany, one of the world's largest and most influential gaming events. This milestone marks an important step in bringing the game to a global audience and sharing our vision of Thai-inspired survival horror with players from around the world.",
 
         "Gamescom has long been recognized as a premier destination for game developers, publishers, media, and players. Being selected to participate provides an exciting opportunity for BE LOST to stand alongside innovative titles from across the industry and introduce its unique world, characters, and atmosphere to an international audience.",
 
         "Visitors will have the opportunity to learn more about the game's development, explore its dark and mysterious setting inspired by Thai folklore, and discover the creative vision that drives the project. The event will also serve as a valuable platform for gathering feedback, connecting with the gaming community, and building new relationships within the industry.",
 
-        "For Fourteen Rain Studio, Gamescom represents more than just an exhibition. It is an opportunity to showcase the creativity and talent of Thai game development on a global stage. We believe that stories rooted in local culture can resonate with players everywhere, and BE LOST is our commitment to delivering an authentic and memorable horror experience.",
+        "For valdus interactive Studio, Gamescom represents more than just an exhibition. It is an opportunity to showcase the creativity and talent of Thai game development on a global stage. We believe that stories rooted in local culture can resonate with players everywhere, and BE LOST is our commitment to delivering an authentic and memorable horror experience.",
 
         "We are honored to bring BE LOST to Gamescom 2025 and would like to thank everyone who has supported the project throughout its development. We look forward to meeting players, media representatives, publishers, business partners, and fellow developers in Cologne, and we are excited to share more updates as we continue our journey toward release.",
     ],

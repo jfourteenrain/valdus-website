@@ -7,7 +7,7 @@ export default function AboutHero() {
       {/* BACKGROUND */}
       <Image
         src="/images/about/about-hero.jpg"
-        alt="About Fourteen Rain"
+        alt="About valdus interactive"
         fill
         priority
         quality={100}
@@ -38,7 +38,7 @@ export default function AboutHero() {
           <div className="my-8 h-px w-[360px] bg-gradient-to-r from-white/70 via-red-500 to-transparent min-[2200px]:my-10 min-[2200px]:w-[500px]" />
 
           <p className="max-w-[600px] text-[16px] leading-8 text-white/70 min-[2200px]:max-w-[760px] min-[2200px]:text-[21px] min-[2200px]:leading-10">
-            Fourteen Rain is an independent game studio creating atmospheric
+            valdus interactive is an independent game studio creating atmospheric
             horror experiences inspired by memory, culture, and cinematic
             storytelling.
           </p>
