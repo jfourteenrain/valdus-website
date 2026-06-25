@@ -14,47 +14,43 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://valdus.co.th"),
-
   title: "Valdus Interactive",
-
   description:
-    "Motion Capture, Interactive Games, Applications, and Immersive Experiences.",
-
+    "Motion capture, interactive experiences, application development, and immersive technology solutions.",
   keywords: [
     "Valdus Interactive",
-    "Valdus Interactive Studio",
-    "BE LOST",
-    "Survival Horror",
-    "Horror Game",
-    "Indie Game Studio",
-    "Thai Game Developer",
-    "Steam Game",
+    "Motion Capture Thailand",
+    "Interactive Installation",
+    "Interactive Experiences",
+    "Application Development",
+    "Immersive Technology",
+    "Digital Experience",
+    "Virtual Production",
+    "Game Development",
+    "Bangkok Technology Studio",
   ],
-
-  authors: [{ name: "Valdus Interactive Studio" }],
-
+  authors: [{ name: "Valdus Interactive" }],
   openGraph: {
-    title: "Valdus Interactive Studio",
+    title: "Valdus Interactive",
     description:
-      "Motion Capture, Interactive Games, Applications, and Immersive Experiences.",
+      "Motion capture, interactive experiences, application development, and immersive technology solutions.",
     type: "website",
     locale: "en_US",
-    siteName: "Valdus Interactive Studio",
+    siteName: "Valdus Interactive",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Valdus Interactive Studio",
+        alt: "Valdus Interactive",
       },
     ],
   },
-
   twitter: {
     card: "summary_large_image",
-    title: "Valdus Interactive Studio",
+    title: "Valdus Interactive",
     description:
-      "Independent game studio creating atmospheric horror experiences inspired by memory, culture, and cinematic storytelling.",
+      "Motion capture, interactive experiences, application development, and immersive technology solutions.",
     images: ["/og-image.jpg"],
   },
 };

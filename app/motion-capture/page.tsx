@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
@@ -6,8 +7,20 @@ export default function MotionCapturePage() {
     <main className="min-h-screen bg-black text-white">
       <Navbar />
 
-      <section className="px-6 pb-24 pt-36">
-        <div className="mx-auto max-w-7xl">
+      <section className="relative overflow-hidden px-6 pb-24 pt-36">
+        <Image
+          src="/images/valdus/motion-capture-hero.jpg"
+          alt="Motion Capture Studio"
+          fill
+          priority
+          quality={100}
+          className="object-cover object-[65%_center] opacity-70"
+        />
+
+        <div className="absolute inset-0 bg-gradient-to-r from-black via-black/1 to-black/10" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/100 via-transparent to-black/10" />
+
+        <div className="relative z-10 mx-auto max-w-7xl">
           <p className="mb-4 text-[12px] font-semibold tracking-[0.35em] text-red-500">
             MOTION CAPTURE STUDIO
           </p>
@@ -30,7 +43,7 @@ export default function MotionCapturePage() {
         </div>
       </section>
 
-      <section className="px-6 pb-28">
+      <section className="px-6 pb-28 pt-20">
         <div className="mx-auto grid max-w-7xl gap-6 md:grid-cols-3">
           {[
             "Optical Motion Capture",
@@ -47,6 +60,7 @@ export default function MotionCapturePage() {
               <p className="mb-4 text-[11px] tracking-[0.28em] text-red-500">
                 CAPABILITY
               </p>
+
               <h2 className="text-xl font-semibold tracking-[0.08em]">
                 {item}
               </h2>
