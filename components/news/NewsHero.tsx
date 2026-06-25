@@ -67,7 +67,7 @@ export default function NewsHero() {
       <div className="relative z-10 mx-auto h-full max-w-[1540px] px-10 min-[2200px]:max-w-[2100px] min-[2200px]:px-12">
         {/* LEFT TITLE */}
         <div className="pt-[128px] min-[2200px]:pt-[175px]">
-          <p className="mb-7 text-[13px] font-semibold uppercase tracking-[0.45em] text-blue-400 min-[2200px]:text-[16px]">
+          <p className="mb-7 text-[13px] font-semibold uppercase tracking-[0.45em] text-red-500 min-[2200px]:text-[16px]">
             LATEST NEWS
           </p>
 
@@ -75,7 +75,7 @@ export default function NewsHero() {
             NEWS
           </h1>
 
-          <div className="my-8 h-px w-[360px] bg-gradient-to-r from-white/70 via-blue-400 to-transparent min-[2200px]:my-10 min-[2200px]:w-[500px]" />
+          <div className="my-8 h-px w-[360px] bg-gradient-to-r from-white/70 via-red-500 to-transparent min-[2200px]:my-10 min-[2200px]:w-[500px]" />
 
           <p className="max-w-[380px] text-[17px] leading-8 text-white/65 min-[2200px]:max-w-[500px] min-[2200px]:text-[22px] min-[2200px]:leading-10">
             Follow the latest updates,

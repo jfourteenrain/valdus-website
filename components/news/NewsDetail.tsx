@@ -82,7 +82,7 @@ export default function NewsDetail({ slug }: { slug: string }) {
         <div className="absolute bottom-16 left-1/2 w-full max-w-[1540px] -translate-x-1/2 px-10">
           {/* BREADCRUMB */}
           <div className="relative -top-12 mb-8 flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-white/50">
-            <Link href="/" className="transition-colors hover:text-blue-400">
+            <Link href="/" className="transition-colors hover:text-red-500">
               HOME
             </Link>
 
@@ -90,17 +90,17 @@ export default function NewsDetail({ slug }: { slug: string }) {
 
             <Link
               href="/news"
-              className="transition-colors hover:text-blue-400"
+              className="transition-colors hover:text-red-500"
             >
               NEWS
             </Link>
 
             <span>/</span>
 
-            <span className="text-blue-400">{article.title}</span>
+            <span className="text-red-500">{article.title}</span>
           </div>
 
-          <div className="mb-4 text-[12px] uppercase tracking-[0.3em] text-blue-400">
+          <div className="mb-4 text-[12px] uppercase tracking-[0.3em] text-red-500">
             {article.category}
           </div>
 

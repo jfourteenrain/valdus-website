@@ -1,7 +1,7 @@
 export default function FeaturedGame() {
   return (
     <div className="border border-white/10 bg-black/70 p-6 backdrop-blur-sm">
-      <p className="mb-4 text-xs tracking-[0.35em] text-blue-400">
+      <p className="mb-4 text-xs tracking-[0.35em] text-red-500">
         FEATURED GAME
       </p>
 
@@ -12,7 +12,7 @@ export default function FeaturedGame() {
         become your worst nightmare.
       </p>
 
-      <button className="mt-6 text-xs font-semibold tracking-[0.2em] text-blue-400">
+      <button className="mt-6 text-xs font-semibold tracking-[0.2em] text-red-500">
         VIEW GAME →
       </button>
     </div>

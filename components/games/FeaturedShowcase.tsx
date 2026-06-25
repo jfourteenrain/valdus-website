@@ -50,13 +50,13 @@ export default function FeaturedShowcase() {
               <Link
                 href="https://store.steampowered.com/app/3959900/BE_LOST/"
                 target="_blank"
-                className="text-[13px] font-semibold tracking-[0.25em] text-blue-400 hover:text-blue-300 min-[2200px]:text-[15px]"
+                className="text-[13px] font-semibold tracking-[0.25em] text-red-500 hover:text-blue-300 min-[2200px]:text-[15px]"
               >
                 WISHLIST NOW →
               </Link>
             </div>
 
-            <button className="mt-8 border border-blue-400/40 px-7 py-4 text-[13px] font-semibold tracking-[0.18em] text-white transition hover:border-blue-400 hover:bg-blue-500/10 min-[2200px]:text-[15px]">
+            <button className="mt-8 border border-red-500/40 px-7 py-4 text-[13px] font-semibold tracking-[0.18em] text-white transition hover:border-red-500 hover:bg-red-500/10 min-[2200px]:text-[15px]">
               ⏵ WATCH TRAILER
             </button>
           </div>

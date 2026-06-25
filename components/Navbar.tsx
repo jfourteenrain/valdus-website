@@ -11,10 +11,11 @@ import { usePathname } from "next/navigation";
 // ======================================================
 const navItems = [
   { label: "HOME", href: "/" },
-  { label: "GAMES", href: "/games" },
+  { label: "SERVICES", href: "/services" },
+  { label: "MOTION CAPTURE", href: "/motion-capture" },
+  { label: "PRODUCTS", href: "/products" },
+  { label: "PORTFOLIO", href: "/portfolio" },
   { label: "ABOUT", href: "/about" },
-  { label: "NEWS", href: "/news" },
-  { label: "CAREERS", href: "/careers" },
   { label: "CONTACT", href: "/contact" },
 ];
 
@@ -42,12 +43,12 @@ export default function Navbar() {
       <div className="mx-auto flex h-20 w-full max-w-[1540px] items-center px-10 min-[2200px]:max-w-[2100px] min-[2200px]:px-12">
         {/* ======================================================
             LOGO
-            แก้รูปโลโก้ได้ที่ /public/images/logo.png
+            แก้รูปโลโก้ได้ที่ /public/images/valdus-logo.png
         ====================================================== */}
         <Link href="/">
           <Image
-            src="/images/logo.png"
-            alt="Fourteen Rain Logo"
+            src="/images/valdus-logo.png"
+            alt="Valdus Interactive Logo"
             width={180}
             height={60}
             priority
@@ -74,15 +75,15 @@ export default function Navbar() {
                 href={item.href}
                 className={`relative pb-3 text-sm font-medium transition ${
                   isActive
-                    ? "!text-blue-400"
-                    : "text-white/80 hover:!text-blue-400"
+                    ? "!text-red-500"
+                    : "text-white/80 hover:!text-red-500"
                 }`}
               >
                 {item.label}
 
                 {/* ขีดสีฟ้าใต้เมนูที่กำลัง active */}
                 {isActive && (
-                  <span className="absolute bottom-0 left-1/2 h-[2px] w-10 -translate-x-1/2 rounded-full bg-blue-400 shadow-[0_0_12px_rgba(96,165,250,0.85)]" />
+                  <span className="absolute bottom-0 left-1/2 h-[2px] w-10 -translate-x-1/2 rounded-full bg-red-500 shadow-[0_0_12px_rgba(239,68,68,0.85)]" />
                 )}
               </Link>
             );
@@ -120,8 +121,8 @@ export default function Navbar() {
                   onClick={() => setIsOpen(false)}
                   className={`text-sm font-medium tracking-[0.2em] transition ${
                     isActive
-                      ? "!text-blue-400"
-                      : "text-white/80 hover:!text-blue-400"
+                      ? "!text-red-500"
+                      : "text-white/80 hover:!text-red-500"
                   }`}
                 >
                   {item.label}

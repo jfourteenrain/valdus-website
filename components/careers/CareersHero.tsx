@@ -22,7 +22,7 @@ export default function CareersHero() {
       {/* CONTENT */}
       <div className="relative z-10 mx-auto flex h-full max-w-[1540px] items-center px-10 min-[2200px]:max-w-[2100px] min-[2200px]:px-12">
         <div className="max-w-[760px]">
-          <p className="mb-7 text-[13px] font-semibold uppercase tracking-[0.45em] text-blue-400 min-[2200px]:text-[16px]">
+          <p className="mb-7 text-[13px] font-semibold uppercase tracking-[0.45em] text-red-500 min-[2200px]:text-[16px]">
             CAREERS
           </p>
 
@@ -45,7 +45,7 @@ export default function CareersHero() {
           <div className="mt-10 flex flex-wrap gap-4">
             <Link
               href="/contact"
-              className="border border-blue-500/40 bg-blue-500/10 px-7 py-4 text-[12px] font-semibold uppercase tracking-[0.2em] text-blue-400 transition hover:bg-blue-500/20"
+              className="border border-blue-500/40 bg-blue-500/10 px-7 py-4 text-[12px] font-semibold uppercase tracking-[0.2em] text-red-500 transition hover:bg-blue-500/20"
             >
               CONTACT US
             </Link>

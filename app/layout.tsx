@@ -13,16 +13,16 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://fourteenrain.com"),
+  metadataBase: new URL("https://valdus.co.th"),
 
-  title: "Fourteen Rain Studio",
+  title: "Valdus Interactive",
 
   description:
-    "Independent game studio creating atmospheric horror experiences inspired by memory, culture, and cinematic storytelling.",
+    "Motion Capture, Interactive Games, Applications, and Immersive Experiences.",
 
   keywords: [
-    "Fourteen Rain",
-    "Fourteen Rain Studio",
+    "Valdus Interactive",
+    "Valdus Interactive Studio",
     "BE LOST",
     "Survival Horror",
     "Horror Game",
@@ -31,28 +31,28 @@ export const metadata: Metadata = {
     "Steam Game",
   ],
 
-  authors: [{ name: "Fourteen Rain Studio" }],
+  authors: [{ name: "Valdus Interactive Studio" }],
 
   openGraph: {
-    title: "Fourteen Rain Studio",
+    title: "Valdus Interactive Studio",
     description:
-      "Independent game studio creating atmospheric horror experiences inspired by memory, culture, and cinematic storytelling.",
+      "Motion Capture, Interactive Games, Applications, and Immersive Experiences.",
     type: "website",
     locale: "en_US",
-    siteName: "Fourteen Rain Studio",
+    siteName: "Valdus Interactive Studio",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Fourteen Rain Studio",
+        alt: "Valdus Interactive Studio",
       },
     ],
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Fourteen Rain Studio",
+    title: "Valdus Interactive Studio",
     description:
       "Independent game studio creating atmospheric horror experiences inspired by memory, culture, and cinematic storytelling.",
     images: ["/og-image.jpg"],

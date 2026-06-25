@@ -55,7 +55,7 @@ export default function GamesHero() {
 
         <div className="relative z-10">
           {/* MOBILE LEFT CONTENT */}
-          <p className="mb-5 text-[11px] font-semibold uppercase tracking-[0.35em] text-blue-400">
+          <p className="mb-5 text-[11px] font-semibold uppercase tracking-[0.35em] text-red-500">
             OUR GAMES
           </p>
 
@@ -63,7 +63,7 @@ export default function GamesHero() {
             GAMES
           </h1>
 
-          <div className="my-6 h-px w-full bg-gradient-to-r from-white/60 via-blue-400 to-transparent" />
+          <div className="my-6 h-px w-full bg-gradient-to-r from-white/60 via-red-500 to-transparent" />
 
           <p className="text-[14px] leading-7 text-white/70">
             We create unforgettable
@@ -89,7 +89,7 @@ export default function GamesHero() {
             <div className="absolute inset-0 bg-gradient-to-t from-black via-black/75 to-transparent" />
 
             <div className="absolute inset-0 flex flex-col justify-end p-6">
-              <p className="mb-3 text-[12px] tracking-[0.35em] text-blue-400">
+              <p className="mb-3 text-[12px] tracking-[0.35em] text-red-500">
                 FEATURED GAME
               </p>
 
@@ -108,7 +108,7 @@ export default function GamesHero() {
                 memories become your worst nightmare.
               </p>
 
-              <span className="mt-6 text-[12px] font-semibold tracking-[0.22em] text-blue-400">
+              <span className="mt-6 text-[12px] font-semibold tracking-[0.22em] text-red-500">
                 VIEW GAME →
               </span>
             </div>
@@ -149,7 +149,7 @@ export default function GamesHero() {
         <div className="relative z-10 mx-auto h-full max-w-[1540px] px-10 min-[2200px]:max-w-[2100px] min-[2200px]:px-12">
           {/* DESKTOP LEFT CONTENT */}
           <div className="pt-[128px] min-[2200px]:pt-[175px]">
-            <p className="mb-7 text-[13px] font-semibold uppercase tracking-[0.45em] text-blue-400 min-[2200px]:text-[16px]">
+            <p className="mb-7 text-[13px] font-semibold uppercase tracking-[0.45em] text-red-500 min-[2200px]:text-[16px]">
               OUR GAMES
             </p>
 
@@ -157,7 +157,7 @@ export default function GamesHero() {
               GAMES
             </h1>
 
-            <div className="my-8 h-px w-[360px] bg-gradient-to-r from-white/70 via-blue-400 to-transparent min-[2200px]:my-10 min-[2200px]:w-[500px]" />
+            <div className="my-8 h-px w-[360px] bg-gradient-to-r from-white/70 via-red-500 to-transparent min-[2200px]:my-10 min-[2200px]:w-[500px]" />
 
             <p className="max-w-[360px] text-[17px] leading-8 text-white/65 min-[2200px]:max-w-[480px] min-[2200px]:text-[22px] min-[2200px]:leading-10">
               We create unforgettable
@@ -193,7 +193,7 @@ export default function GamesHero() {
             <Link
               href="https://store.steampowered.com/app/3959900/BE_LOST/"
               target="_blank"
-              className="mt-6 inline-block text-[12px] font-semibold tracking-[0.22em] text-blue-400 hover:text-blue-300 min-[2200px]:text-[14px]"
+              className="mt-6 inline-block text-[12px] font-semibold tracking-[0.22em] text-red-500 hover:text-blue-300 min-[2200px]:text-[14px]"
             >
               WISHLIST NOW →
             </Link>

@@ -32,7 +32,7 @@ export default function Footer() {
             แก้ข้อความลิขสิทธิ์ได้ตรงนี้
         ====================================================== */}
         <p className="text-[11px] text-white/35 min-[2200px]:text-[12px]">
-          © 2026 Fourteen Rain Studio. All rights reserved.
+          © 2026 Valdus Interactive. All rights reserved.
         </p>
 
         {/* ======================================================

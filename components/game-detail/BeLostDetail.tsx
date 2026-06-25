@@ -63,19 +63,19 @@ export default function BeLostDetail() {
         <div className="relative z-10">
           {/* BREADCRUMB */}
           <div className="flex items-center gap-2 text-[10px] uppercase tracking-[0.25em] text-white/45">
-            <Link href="/" className="hover:text-blue-400">
+            <Link href="/" className="hover:text-red-500">
               HOME
             </Link>
 
             <span>/</span>
 
-            <Link href="/games" className="hover:text-blue-400">
+            <Link href="/games" className="hover:text-red-500">
               GAMES
             </Link>
 
             <span>/</span>
 
-            <span className="text-blue-400">BE LOST</span>
+            <span className="text-red-500">BE LOST</span>
           </div>
 
           {/* LOGO */}
@@ -88,9 +88,9 @@ export default function BeLostDetail() {
             className="mt-8 h-auto w-[280px] object-contain"
           />
 
-          <div className="mt-7 h-px w-full bg-gradient-to-r from-white/60 via-blue-400 to-transparent" />
+          <div className="mt-7 h-px w-full bg-gradient-to-r from-white/60 via-red-500 to-transparent" />
 
-          <p className="mt-7 text-[12px] font-semibold uppercase tracking-[0.3em] text-blue-400">
+          <p className="mt-7 text-[12px] font-semibold uppercase tracking-[0.3em] text-red-500">
             THIRD-PERSON SURVIVAL HORROR
           </p>
 
@@ -104,7 +104,7 @@ export default function BeLostDetail() {
           <button
             type="button"
             onClick={() => setIsVideoOpen(true)}
-            className="group relative mt-8 aspect-video w-full overflow-hidden rounded-md border border-white/10 transition hover:border-blue-400/50"
+            className="group relative mt-8 aspect-video w-full overflow-hidden rounded-md border border-white/10 transition hover:border-red-500/50"
           >
             <Image
               src="/images/games/be-lost-feature.jpg"
@@ -115,7 +115,7 @@ export default function BeLostDetail() {
 
             <div className="absolute inset-0 bg-black/25" />
 
-            <div className="absolute left-1/2 top-1/2 flex h-16 w-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-white/80 bg-black/30 text-white transition group-hover:scale-110 group-hover:border-blue-400 group-hover:text-blue-400">
+            <div className="absolute left-1/2 top-1/2 flex h-16 w-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-white/80 bg-black/30 text-white transition group-hover:scale-110 group-hover:border-red-500 group-hover:text-red-500">
               ▶
             </div>
           </button>
@@ -125,7 +125,7 @@ export default function BeLostDetail() {
             <Link
               href="https://store.steampowered.com/app/3959900/BE_LOST/"
               target="_blank"
-              className="border border-blue-500/40 bg-blue-500/10 px-6 py-4 text-center text-[12px] font-semibold uppercase tracking-[0.2em] text-blue-400"
+              className="border border-blue-500/40 bg-blue-500/10 px-6 py-4 text-center text-[12px] font-semibold uppercase tracking-[0.2em] text-red-500"
             >
               WISHLIST ON STEAM ↗
             </Link>
@@ -133,7 +133,7 @@ export default function BeLostDetail() {
             <button
               type="button"
               onClick={() => setIsVideoOpen(true)}
-              className="border border-white/20 px-6 py-4 text-[12px] font-semibold uppercase tracking-[0.2em] text-white/75 transition hover:border-blue-400 hover:text-blue-400"
+              className="border border-white/20 px-6 py-4 text-[12px] font-semibold uppercase tracking-[0.2em] text-white/75 transition hover:border-red-500 hover:text-red-500"
             >
               WATCH TRAILER ▷
             </button>
@@ -205,7 +205,7 @@ export default function BeLostDetail() {
           {/* TOP INFO */}
           <div className="pt-[64px] min-[2200px]:pt-[96px]">
             <div className="flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] text-white/50">
-              <Link href="/" className="transition-colors hover:text-blue-400">
+              <Link href="/" className="transition-colors hover:text-red-500">
                 HOME
               </Link>
 
@@ -213,14 +213,14 @@ export default function BeLostDetail() {
 
               <Link
                 href="/games"
-                className="transition-colors hover:text-blue-400"
+                className="transition-colors hover:text-red-500"
               >
                 GAMES
               </Link>
 
               <span>/</span>
 
-              <span className="text-blue-400">BE LOST</span>
+              <span className="text-red-500">BE LOST</span>
             </div>
 
             <Image
@@ -232,9 +232,9 @@ export default function BeLostDetail() {
               className="mt-7 h-auto w-[260px] object-contain min-[2200px]:w-[360px]"
             />
 
-            <div className="mt-6 h-px w-[300px] bg-gradient-to-r from-white/70 via-blue-400 to-transparent min-[2200px]:w-[420px]" />
+            <div className="mt-6 h-px w-[300px] bg-gradient-to-r from-white/70 via-red-500 to-transparent min-[2200px]:w-[420px]" />
 
-            <p className="mt-6 text-[11px] font-semibold uppercase tracking-[0.32em] text-blue-400 min-[2200px]:text-[14px]">
+            <p className="mt-6 text-[11px] font-semibold uppercase tracking-[0.32em] text-red-500 min-[2200px]:text-[14px]">
               THIRD-PERSON SURVIVAL HORROR
             </p>
 
@@ -248,7 +248,7 @@ export default function BeLostDetail() {
               <Link
                 href="https://store.steampowered.com/app/3959900/BE_LOST/"
                 target="_blank"
-                className="border border-blue-500/40 bg-blue-500/10 px-6 py-3 text-[10px] font-semibold uppercase tracking-[0.2em] text-blue-400 transition hover:bg-blue-500/20 min-[2200px]:px-8 min-[2200px]:py-4 min-[2200px]:text-[12px]"
+                className="border border-blue-500/40 bg-blue-500/10 px-6 py-3 text-[10px] font-semibold uppercase tracking-[0.2em] text-red-500 transition hover:bg-blue-500/20 min-[2200px]:px-8 min-[2200px]:py-4 min-[2200px]:text-[12px]"
               >
                 WISHLIST ON STEAM ↗
               </Link>
@@ -256,7 +256,7 @@ export default function BeLostDetail() {
               <button
                 type="button"
                 onClick={() => setIsVideoOpen(true)}
-                className="border border-white/20 px-6 py-3 text-[10px] font-semibold uppercase tracking-[0.2em] text-white/75 transition hover:border-blue-400 hover:text-blue-400 min-[2200px]:px-8 min-[2200px]:py-4 min-[2200px]:text-[12px]"
+                className="border border-white/20 px-6 py-3 text-[10px] font-semibold uppercase tracking-[0.2em] text-white/75 transition hover:border-red-500 hover:text-red-500 min-[2200px]:px-8 min-[2200px]:py-4 min-[2200px]:text-[12px]"
               >
                 WATCH TRAILER ▷
               </button>
@@ -271,7 +271,7 @@ export default function BeLostDetail() {
               <button
                 type="button"
                 onClick={() => setIsVideoOpen(true)}
-                className="group relative h-[220px] w-full overflow-hidden rounded-md border border-white/10 transition hover:border-blue-400/50 min-[2200px]:h-[315px]"
+                className="group relative h-[220px] w-full overflow-hidden rounded-md border border-white/10 transition hover:border-red-500/50 min-[2200px]:h-[315px]"
               >
                 <Image
                   src="/images/games/be-lost-feature.jpg"
@@ -282,7 +282,7 @@ export default function BeLostDetail() {
 
                 <div className="absolute inset-0 bg-black/25" />
 
-                <div className="absolute left-1/2 top-1/2 flex h-16 w-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-white/80 bg-black/30 text-white transition group-hover:scale-110 group-hover:border-blue-400 group-hover:text-blue-400">
+                <div className="absolute left-1/2 top-1/2 flex h-16 w-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-white/80 bg-black/30 text-white transition group-hover:scale-110 group-hover:border-red-500 group-hover:text-red-500">
                   ▶
                 </div>
               </button>
@@ -294,7 +294,7 @@ export default function BeLostDetail() {
                     key={index}
                     type="button"
                     onClick={() => setSelectedScreenshot(index)}
-                    className="relative h-[102px] overflow-hidden rounded-md border border-white/10 transition hover:border-blue-400/50 min-[2200px]:h-[149.5px]"
+                    className="relative h-[102px] overflow-hidden rounded-md border border-white/10 transition hover:border-red-500/50 min-[2200px]:h-[149.5px]"
                   >
                     <Image
                       src={image}

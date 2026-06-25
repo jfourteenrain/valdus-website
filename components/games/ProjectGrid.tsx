@@ -39,11 +39,11 @@ export default function ProjectGrid() {
             SECTION TITLE
             ====================================================== */}
         <div className="mb-7 flex items-center gap-5 min-[2200px]:mb-10">
-          <p className="text-[14px] font-semibold tracking-[0.45em] text-blue-400 min-[2200px]:text-[17px]">
+          <p className="text-[14px] font-semibold tracking-[0.45em] text-red-500 min-[2200px]:text-[17px]">
             ALL PROJECTS
           </p>
 
-          <div className="h-px flex-1 max-w-[320px] bg-gradient-to-r from-white/60 via-blue-500/70 to-transparent" />
+          <div className="h-px flex-1 max-w-[320px] bg-gradient-to-r from-white/60 via-red-500/70 to-transparent" />
         </div>
 
         {/* ======================================================
