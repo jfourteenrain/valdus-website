@@ -7,38 +7,45 @@ export default function ProductsPage() {
     <main className="min-h-screen bg-black text-white">
       <Navbar />
 
-      <section className="relative overflow-hidden px-6 pb-24 pt-36">
-        <Image
-          src="/images/valdus/products-herov2.jpg"
-          alt="Valdus Products"
-          fill
-          priority
-          quality={100}
-          className="object-cover object-[70%_center] opacity-70"
-        />
+      <section className="relative overflow-hidden bg-black">
+        <div className="relative h-[620px] w-full overflow-hidden">
+          <Image
+            src="/images/valdus/products-herov2.jpg"
+            alt="Valdus Products"
+            width={2560}
+            height={1440}
+            priority
+            quality={95}
+            sizes="100vw"
+            className="h-full w-full object-cover object-center"
+          />
 
-        <div className="absolute inset-0 bg-gradient-to-r from-black via-black/10 to-black/10" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/100 via-transparent to-black/10" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/20 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/100 via-transparent to-transparent" />
 
-        <div className="relative z-10 mx-auto max-w-7xl">
-          <p className="mb-4 text-[12px] font-semibold tracking-[0.35em] text-red-500">
-            PRODUCTS
-          </p>
+          <div className="absolute inset-0 px-6 pt-36">
+            <div className="mx-auto max-w-7xl">
+              <p className="mb-4 text-[12px] font-semibold tracking-[0.35em] text-red-500">
+                PRODUCTS
+              </p>
 
-          <h1 className="max-w-5xl text-5xl font-light leading-tight tracking-[0.08em] md:text-7xl">
-            MOTION
-            <br />
-            CAPTURE
-            <br />
-            SYSTEMS.
-          </h1>
+              <h1 className="max-w-5xl text-5xl font-light leading-tight tracking-[0.08em] md:text-7xl">
+                MOTION
+                <br />
+                CAPTURE
+                <br />
+                SYSTEMS.
+              </h1>
 
-          <div className="my-8 h-px w-full max-w-md bg-gradient-to-r from-white/60 via-red-500 to-transparent" />
+              <div className="my-8 h-px w-full max-w-md bg-gradient-to-r from-white/60 via-red-500 to-transparent" />
 
-          <p className="max-w-2xl text-base leading-8 text-white/65">
-            Motion capture hardware, studio packages, and production solutions
-            for studios, universities, research teams, and creative companies.
-          </p>
+              <p className="max-w-2xl text-base leading-8 text-white/80">
+                Motion capture hardware, studio packages, and production
+                solutions for studios, universities, research teams, and
+                creative companies.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 

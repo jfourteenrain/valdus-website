@@ -7,17 +7,17 @@ export default function PortfolioPage() {
     <main className="min-h-screen bg-black text-white">
       <Navbar />
 
-      <section className="relative h-[620px] overflow-hidden px-6 pt-36">
+      <section className="relative h-[620px] overflow-hidden px-6 pt-36 xl:h-[720px] 2xl:h-[820px]">
         <Image
           src="/images/valdus/portfolio-hero.jpg"
           alt="Valdus Portfolio"
           fill
           priority
           quality={100}
-          className="object-cover object-[70%_center] opacity-85"
+          className="object-cover object-[70%_center] xl:object-[70%_45%] 2xl:object-[70%_40%] opacity-85"
         />
 
-        <div className="absolute inset-0 bg-gradient-to-r from-black via-black/1 to-black/10" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black via-black/1 to-black/5" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/100 via-transparent to-black/5" />
 
         <div className="relative z-10 mx-auto max-w-7xl">

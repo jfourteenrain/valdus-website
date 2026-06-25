@@ -29,7 +29,7 @@ export default function AboutPage() {
     <main className="min-h-screen bg-black text-white">
       <Navbar />
 
-      <section className="relative h-[620px] overflow-hidden px-6 pt-36">
+      <section className="relative h-[620px] overflow-hidden px-6 pt-36 xl:h-[720px] 2xl:h-[820px]">
         <Image
           src="/images/valdus/about-hero.jpg"
           alt="About Valdus Interactive"
