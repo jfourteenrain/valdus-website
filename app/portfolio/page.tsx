@@ -1,6 +1,8 @@
 import Image from "next/image";
+import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { projects } from "@/data/portfolio";
 
 export default function PortfolioPage() {
   return (
@@ -14,7 +16,7 @@ export default function PortfolioPage() {
           fill
           priority
           quality={100}
-          className="object-cover object-[70%_center] xl:object-[70%_45%] 2xl:object-[70%_40%] opacity-85"
+          className="object-cover object-[70%_center] opacity-85"
         />
 
         <div className="absolute inset-0 bg-gradient-to-r from-black via-black/1 to-black/5" />
@@ -36,34 +38,49 @@ export default function PortfolioPage() {
           <div className="my-8 h-px w-full max-w-md bg-gradient-to-r from-white/60 via-red-500 to-transparent" />
 
           <p className="max-w-2xl text-base leading-8 text-white/70">
-            Selected works in interactive installations, motion capture,
-            applications, exhibitions, and immersive digital experiences.
+            Selected works in interactive experiences, VR, AR, websites,
+            applications, games, simulation, motion capture, and backend
+            systems.
           </p>
         </div>
       </section>
 
       <section className="px-6 pb-28 pt-20">
         <div className="mx-auto grid max-w-7xl gap-6 md:grid-cols-3">
-          {[
-            "Interactive Installation",
-            "Motion Capture Production",
-            "Museum Experience",
-            "Event Technology",
-            "Application Development",
-            "Game & Real-time System",
-          ].map((item) => (
-            <div
-              key={item}
-              className="min-h-[220px] border border-white/10 bg-white/[0.03] p-7 transition-all duration-300 hover:-translate-y-1 hover:border-red-500/50 hover:bg-red-500/[0.04] hover:shadow-[0_0_35px_rgba(239,68,68,0.2)]"
+          {projects.map((item) => (
+            <Link
+              key={item.slug}
+              href={`/portfolio/${item.slug}`}
+              className="group overflow-hidden border border-white/10 bg-white/[0.03] transition-all duration-300 hover:-translate-y-1 hover:border-red-500/50 hover:bg-red-500/[0.04] hover:shadow-[0_0_35px_rgba(239,68,68,0.2)]"
             >
-              <p className="mb-4 text-[11px] tracking-[0.28em] text-red-500">
-                PROJECT
-              </p>
+              <div className="relative h-[220px] overflow-hidden bg-black">
+                <Image
+                  src={item.image}
+                  alt={item.title}
+                  fill
+                  quality={95}
+                  className="object-cover object-center transition-all duration-500 group-hover:scale-105 group-hover:brightness-110"
+                />
+              </div>
 
-              <h2 className="text-xl font-semibold leading-8 tracking-[0.08em]">
-                {item}
-              </h2>
-            </div>
+              <div className="p-7">
+                <p className="mb-4 text-[11px] tracking-[0.28em] text-red-500">
+                  {item.category}
+                </p>
+
+                <h2 className="mb-4 text-xl font-semibold leading-8 tracking-[0.08em]">
+                  {item.title}
+                </h2>
+
+                <p className="text-sm leading-7 text-white/60">
+                  {item.description}
+                </p>
+
+                <p className="mt-6 text-[11px] font-semibold tracking-[0.22em] text-white/50 transition-all duration-300 group-hover:text-red-400">
+                  VIEW PROJECT →
+                </p>
+              </div>
+            </Link>
           ))}
         </div>
       </section>
